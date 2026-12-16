@@ -1,0 +1,134 @@
+{
+  "entities": {
+    "invariant.headless_ui_never_deadlocks": {
+      "verifier_symbols": {
+        "tests::rpc-client.test::rpc_client::correlates_commands_and_auto_cancels_headless_extension_ui_requests": {
+          "file": "tests/rpc-client.test.js",
+          "body_hash": "8ab073d6a6abcc8b7fe08385d903995d57f2c3a8274d1d03209abf9d8e59c803"
+        }
+      }
+    },
+    "invariant.lf_only_jsonl": {
+      "verifier_symbols": {
+        "tests::framing.test::framing::preserves_unicode_line_separators_inside_json_strings": {
+          "file": "tests/framing.test.js",
+          "body_hash": "d60f5b8691a18d629c5ec094c9d4f9de9511974c1ab123a87aba8d234f8e732b"
+        },
+        "tests::framing.test::framing::strips_crlf_and_rejects_oversized_lines": {
+          "file": "tests/framing.test.js",
+          "body_hash": "833b8f87798c35abfbfe5f1826c5390aee82785d8e405c5c8b69b82b65fe9bbb"
+        }
+      }
+    },
+    "invariant.soft_timeout_preserves_running_session": {
+      "verifier_symbols": {
+        "tests::session-manager.test::session_manager::returns_running_on_soft_timeout_and_completes_via_incremental_poll": {
+          "file": "tests/session-manager.test.js",
+          "body_hash": "0074fc25f6514ed2072fcab2f149ff2cf85b69296a7cfe6a421ff627c3cc95ad"
+        }
+      }
+    },
+    "component.entry": {
+      "signatures": {
+        "bin::pi-rpc-mcp::createRuntime": {
+          "file": "bin/pi-rpc-mcp.js",
+          "signature_hash": "2a7d047cc66e5278a01cc6de256ddb212819338c772d88f22e5b7ffb20f446db"
+        }
+      }
+    },
+    "component.framing": {
+      "signatures": {
+        "src::framing::JsonlLineSplitter": {
+          "file": "src/framing.js",
+          "signature_hash": "875ca252d0706dc6d87f82e787955a050dde31f962dafde8d55849b77422a7d0"
+        },
+        "src::framing::encodeJsonl": {
+          "file": "src/framing.js",
+          "signature_hash": "99bd0c167f5f6781366ebd5e9d9c8387aedb339428f264ef8f2a9f0adfbf798b"
+        }
+      }
+    },
+    "component.mcp": {
+      "signatures": {
+        "src::mcp-server::McpServer": {
+          "file": "src/mcp-server.js",
+          "signature_hash": "119978c36daac0b0ad3716c0b79beb4f693983ff6a38445ade4adf18dff0d1ed"
+        },
+        "src::mcp-server::createToolDefinitions": {
+          "file": "src/mcp-server.js",
+          "signature_hash": "badb968ea0f61848c8bf284ddb514a1ba016beca90f4281b7684f417847e0023"
+        }
+      }
+    },
+    "component.rpc": {
+      "signatures": {
+        "src::rpc-client::PiRpcClient": {
+          "file": "src/rpc-client.js",
+          "signature_hash": "4a88efb94907e7982fa18ea005712f98770df186c9564712174c49d2f1cc88bb"
+        },
+        "src::rpc-client::buildPiArgs": {
+          "file": "src/rpc-client.js",
+          "signature_hash": "92cbb0054f6786e67e77cf929129da8b3980d382aae85b4990a8b9eb8a85a762"
+        }
+      }
+    },
+    "component.session": {
+      "signatures": {
+        "src::session-manager::SessionManager": {
+          "file": "src/session-manager.js",
+          "signature_hash": "65acaa386ccd2f029076c1f659b6ef7a987a7c5be4552e503a1b3d388c8e1248"
+        }
+      }
+    },
+    "operation.mcp::handle_request": {
+      "signatures": {
+        "src::mcp-server::McpServer::handleRequest": {
+          "file": "src/mcp-server.js",
+          "signature_hash": "e6c546fa4a3457875612a9a760c3f3627b8018a193889b082d3c284b416cf521"
+        }
+      },
+      "verifier_symbols": {
+        "tests::mcp-server.test::mcp_server::handles_initialize_tools_list_and_end_to_end_pi_tool_calls": {
+          "file": "tests/mcp-server.test.js",
+          "body_hash": "070a7e9933589b2e9e36849c32b0e2b951e0b6cf3767af4ffc6695d823cbb220"
+        }
+      }
+    },
+    "operation.rpc::send_command": {
+      "signatures": {
+        "src::rpc-client::PiRpcClient::sendCommand": {
+          "file": "src/rpc-client.js",
+          "signature_hash": "4f4cbf42f8f219d421df77bbe6071adf31c27ce7527ff1053b183c78b129e441"
+        }
+      },
+      "verifier_symbols": {
+        "tests::rpc-client.test::rpc_client::correlates_commands_and_auto_cancels_headless_extension_ui_requests": {
+          "file": "tests/rpc-client.test.js",
+          "body_hash": "8ab073d6a6abcc8b7fe08385d903995d57f2c3a8274d1d03209abf9d8e59c803"
+        }
+      }
+    },
+    "operation.session::prompt_and_poll": {
+      "signatures": {
+        "src::session-manager::SessionManager::poll": {
+          "file": "src/session-manager.js",
+          "signature_hash": "3136b30f614dcef8b8cf17c3a80a95d03540ccd225f4999a419fd9e97a1dadc5"
+        },
+        "src::session-manager::SessionManager::prompt": {
+          "file": "src/session-manager.js",
+          "signature_hash": "ce437821c0fe47086fccb6dec09f73673c272b33c4e440b4c682358a35890626"
+        }
+      },
+      "verifier_symbols": {
+        "tests::session-manager.test::session_manager::handles_wait_mode_handled_disposition_steer_and_orderly_close": {
+          "file": "tests/session-manager.test.js",
+          "body_hash": "8f6ba8dc124b966783533bb3fc4153ad95ac3f25a390e76d518c63327494a178"
+        },
+        "tests::session-manager.test::session_manager::returns_running_on_soft_timeout_and_completes_via_incremental_poll": {
+          "file": "tests/session-manager.test.js",
+          "body_hash": "0074fc25f6514ed2072fcab2f149ff2cf85b69296a7cfe6a421ff627c3cc95ad"
+        }
+      }
+    }
+  }
+}

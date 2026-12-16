@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Run unit and integration tests
+        run: npm test
+      - name: Install AEL 0.3.0
+        run: curl -fsSL https://ael.sh | sh && echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: Verify AEL contract
+        run: ael --no-daemon check --strict
